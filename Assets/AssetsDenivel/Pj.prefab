@@ -30,7 +30,7 @@ Transform:
   m_GameObject: {fileID: 2221130882052300455}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.559, y: -0.305, z: 1.121}
+  m_LocalPosition: {x: 1.105, y: -0.305, z: 1.121}
   m_LocalScale: {x: 0.11094164, y: 0.13242552, z: 0.44101882}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -126,7 +126,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _shootPos: {fileID: 6165253821532059924}
   Portal_blue: {fileID: 2524778304493345575, guid: f33cb5b323e9b98499ddf42181b11614, type: 3}
-  Portal_or: {fileID: 0}
+  Portal_or: {fileID: 2524778304493345575, guid: aa9e7ec027ce9fc4b86d0c23bbd1597b, type: 3}
   _speed: 100
   _cooldown: 0.5
   canShoot: 0
@@ -557,7 +557,7 @@ Transform:
   m_GameObject: {fileID: 5236218746307786069}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.51, y: 1.41, z: 2.58}
+  m_LocalPosition: {x: -8.08, y: 1.41, z: -0.05}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

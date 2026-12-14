@@ -67,7 +67,7 @@ Material:
     - _Smoothness: 1
     - _X: 29.7
     - _amplitude: 0.002
-    - _border: 0.46
+    - _border: 0.36
     - _metallic: 0
     - _x2: 5.04
     - _y: 2
@@ -77,7 +77,7 @@ Material:
     - _Offset: {r: 1, g: 1, b: 0, a: 0}
     - _Offset1: {r: 0, g: 0, b: 0, a: 0}
     - _Uv1: {r: 5, g: 1, b: 0, a: 0}
-    - _Uv2: {r: 2, g: 2, b: 0, a: 0}
+    - _Uv2: {r: 10.94, g: 2, b: 0, a: 0}
     - _Uv3: {r: 1, g: 1, b: 0, a: 0}
     - _smoothness: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
