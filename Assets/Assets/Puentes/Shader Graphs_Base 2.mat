@@ -76,7 +76,7 @@ Material:
     - _Metallic: {r: 0, g: 0, b: 0, a: 0}
     - _Offset: {r: 1, g: 1, b: 0, a: 0}
     - _Offset1: {r: 0, g: 0, b: 0, a: 0}
-    - _Uv1: {r: 0.2, g: 0.2, b: 0, a: 0}
+    - _Uv1: {r: 0.03, g: 0.03, b: 0, a: 0}
     - _Uv2: {r: 2, g: 2, b: 0, a: 0}
     - _Uv3: {r: 1, g: 1, b: 0, a: 0}
     - _smoothness: {r: 0, g: 0, b: 0, a: 0}
